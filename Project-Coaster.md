@@ -1,9 +1,16 @@
 Welcome to the CART_412 wiki!
 
-# Project 1 References
+# Project References
 
 ## Contemporary: Robert Jahns
 
 
 _This manipulated photograph was created by Robert Jahns in 2015. Known for his photograph manipulations, Robert’s works all play with this idea of faulty scaling and out-of-proportion backgrounds. The end result is a realistic photograph with a lot of exaggeration. In this particular piece, Robert aims at obtaining a ‘feared’ reaction, possibly to those who already have a fear of rollercoasters or heights. What makes this piece so compelling is its realism, and this idea is what I intend to build on. When 3D modeling photorealism, its important to pay attention to every small detail as well as proper lighting and rendering. When looking at this photograph, I’m able to understand what realistic lighting would look like on a rollercoaster as well as the proper textures for all parts. In relation to the concept, this rollercoaster clearly shows unrealistic heights. Therefore, my end result is to imitate this idea of a photorealistic rollercoaster designed and built with exaggeration. When considering the core aspects of Robert’s piece, one can notice that the background also plays a huge role as a whole. This is where background will also play a large role in my project. Having the entire scene sit in an HDR background will add to its photorealistic look and finishing touches._
+
+
+
+## Historical: Roller Coaster Tycoon (1999)
+
+
+_The first roller coaster building game released in 1999. I chose this piece not for the aesthetics, but for the idea behind it. Roller Coaster Tycoon quickly became well known and very popular because it gave a sense of freedom in terms of design, that the players could create whatever rollercoaster they desired. With this, players could then design and create unrealistic rollercoasters that would regardless, still work. Upon its release, Roller Coaster Tycoon released sequels with even more freedom and features, as did other game studios. This idea of creating/building your own rides grew popular from that point on. I believe this idea of creating an unrealistic rollercoaster and putting people on it gave the players this satisfaction that gravity and physics are irrelevant to design. In relation to my project, having played this game before, I can push this idea of unrealistic creations and build my track to be unique and crazy in design. Along with the track design, Roller Coaster Tycoon allowed the players to customize their coaster. From colors to queue-line design, players could choose how they wanted their coaster to look, which is also what I intend to build on. Looking at real rollercoasters in actual theme-parks, every rollercoaster has its own theme and design to add to its uniqueness, therefore my project will also include this idea of theme design._
 
