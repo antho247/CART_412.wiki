@@ -18,7 +18,7 @@ _The first roller coaster building game released in 1999. I chose this piece not
 
 # Project Details
 
-_Passengers, 2018
+_Passengers, 2018_
 _3D Modelling and Animation_
 _Blender, Substance Painter, Adobe After Effects_
 _Solo Work; Responsible for Modelling, Texturing, Lighting, Animation, Video Editing_
