@@ -18,10 +18,10 @@ _The first roller coaster building game released in 1999. I chose this piece not
 
 # Project Details
 
-## Passengers, 2018
-## 3D Modelling and Animation
-## Blender, Substance Painter, Adobe After Effects
-## Solo Work; Responsible for Modelling, Texturing, Lighting, Animation, Video Editing
+_Passengers, 2018
+_3D Modelling and Animation
+_Blender, Substance Painter, Adobe After Effects
+_Solo Work; Responsible for Modelling, Texturing, Lighting, Animation, Video Editing
 
 
 _This project explores the concepts of Acrophobia and Deception through 3D modelling. The work Passengers focuses on recreating and exploring this fear or phobia many people have in regards to rollercoasters or rides in general. In this case, Passengers takes its viewers on a ride unlike any other coaster. This rollercoaster was created with many exaggerations including; impossible heights, unrealistic speeds, and mind-bending twists, all from which viewers can experience an on-ride POV. The work Passengers also portrays parallel worlds. More specifically, the coaster takes the riders through a dystopian-like environment in contradiction to the futuristic sci-fi look in that of the coaster. The main goal, at first, is that the riders don’t get a full view of the environment they are in, only seeing the the futuristic boarding platform. Riders will then only get the full view once at the top of the coaster. This alter in the environment is where the concept of deception has an inception.  To even broaden the experience, Passengers will be available in VR. This will allow the riders to get a full view of the world they are submerged in as well as allow them to look in the direction they desire._
